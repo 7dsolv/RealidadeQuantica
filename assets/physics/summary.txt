@@ -1,15 +1,15 @@
 Lattice SU(3) 2^4, pure gauge
-Beta: 5.542898, measurements: 80, seed: 10739221
-Wilson mean: 0.609447536838
-Metropolis acceptance: 0.17024740
-Gauge invariance delta: 6.661338e-16
-SU(3) unitarity error: 1.191223e-14
-SU(3) determinant error: 8.931777e-15
+Beta: 5.543118, measurements: 80, seed: 10796245
+Wilson mean: 0.599438130052
+Metropolis acceptance: 0.18863932
+Gauge invariance delta: 1.110223e-15
+SU(3) unitarity error: 1.214623e-14
+SU(3) determinant error: 9.328516e-15
 Wave packet sigma(t): 0.903620834335
 Wave probability integral: 1.000000000000
 Cosmic age H0^-1: 0.950608110262
 Omega_k: 0.000000000000, present q0: -0.527320000000
-Autonomous cycle: 98
-Agent curiosity/coherence: 0.075058 / 0.994290
-Ramsey phase and ideal P(1): 3.70208684 / 0.92349625
+Autonomous cycle: 99
+Agent curiosity/coherence: 0.071816 / 0.993800
+Ramsey phase and ideal P(1): 3.84838298 / 0.88022507
 MATLAB/Fortran max error: 2.220446e-16
