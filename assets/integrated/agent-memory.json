@@ -3,39 +3,39 @@
   "objective": "validation balanced accuracy minus 0.15 FPR",
   "policy": "UCB1 over three training configurations",
   "counts": [
-    19,
-    19,
-    16
+    21,
+    21,
+    18
   ],
   "reward_sum": [
-    14.83072916666667,
-    15.015755208333335,
-    11.812890625
+    16.409114583333338,
+    16.583593750000002,
+    13.342317708333333
   ],
   "best_reward": 0.81028645833333324,
   "best_arm": 2,
   "test_used_for_selection": false,
-  "cycle": 9,
+  "cycle": 10,
   "resumed": true,
   "before_counts": [
-    16,
-    17,
-    15
+    19,
+    19,
+    16
   ],
   "before_reward_sum": [
-    12.509895833333337,
-    13.434895833333334,
-    11.058984375
+    14.83072916666667,
+    15.015755208333335,
+    11.812890625
   ],
   "best_seed": 8611,
   "experiments": 6,
   "training_complete": true,
   "policy_scores": [
-    0.78056469298245634,
-    0.79030290570175443,
-    0.7383056640625
+    0.781386408730159,
+    0.7896949404761906,
+    0.74123987268518521
   ],
-  "source_revision": "962d9c53ca1b867bbf435a0640b62c5c943ff95f",
+  "source_revision": "37329cbdd14c203b6d05490aafe44a687b91fe70",
   "research_contract": "b120cff3dfc64b01198035dfd966db0ada72331a863f41f30ba9a44ad7655292",
-  "revalidated_best_reward": 0.8100260416666667
+  "revalidated_best_reward": 0.81028645833333324
 }
