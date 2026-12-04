@@ -25,7 +25,7 @@
     },
     {
       "name": "quantization.json",
-      "sha256": "6c5f5db5b4049b19efdca720307981898dc1c0c87de6f70c6a0f6013c84a583d"
+      "sha256": "328a0c6a8733ca1ea75ed922a9235abb435eafa0726c9402dfdd393729935d22"
     },
     {
       "name": "konaet-int8.bin",
