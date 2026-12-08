@@ -58,7 +58,7 @@ jobs:
           cp models/anomalynet/LICENSE.txt artifacts/integrated/AnomalyNet-LICENSE.txt
           cp models/anomalynet/NOTICE.txt artifacts/integrated/AnomalyNet-NOTICE.txt
           cp integrated/LICENSE.txt artifacts/integrated/KONAET-LICENSE.txt
-      - uses: matlab-actions/setup-matlab@f9e43010f1ae678f7cfa0542fe2a4f60f7d1ad8d # v3
+      - uses: matlab-actions/setup-matlab@561cd5a9cb2e0fad85552fa38f63101ac36c8e17 # v3
         with:
           release: R2026b
           cache: true

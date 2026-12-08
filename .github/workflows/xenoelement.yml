@@ -59,7 +59,7 @@ jobs:
           iverilog -g2012 -s xeno_fusion_tb -o build/xeno_fusion \
             systemverilog/xeno_fusion.sv systemverilog/xeno_fusion_tb.sv
           vvp build/xeno_fusion | tee artifacts/xeno/fpga.log
-      - uses: matlab-actions/setup-matlab@f9e43010f1ae678f7cfa0542fe2a4f60f7d1ad8d # v3
+      - uses: matlab-actions/setup-matlab@561cd5a9cb2e0fad85552fa38f63101ac36c8e17 # v3
         with:
           release: R2026b
           cache: true
