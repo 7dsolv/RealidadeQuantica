@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_revision": "b8a33d7d0f2d74a69c05f98fd22996ee60dad362",
+  "source_revision": "799ad433aa5af89d44705e0917386c5a2aec5068",
   "profile": "temperature-anomaly-research-v1",
   "status": "RESEARCH_ONLY",
   "deployment_qualified": false,
@@ -64,7 +64,7 @@
     }
   ],
   "reason": "Observed public series and simulated RTL do not qualify a physical product. New device holdout and bench evidence require separate review.",
-  "benchmark_sha256": "6e6ddccca0900f654a40b33b88dab6ad25759c84ab07b5e7e957dc413be088d5",
-  "model_bundle_sha256": "c16cf95989e9390d8b0a63df7ba7bceae21e9c8731dc6e1827352a9e93d5061b",
+  "benchmark_sha256": "959cb447757d67ef4767d049e2f5f9de9c40e7d08b54f0f1ba3ec935675917f7",
+  "model_bundle_sha256": "2eadc9bd1fefaa29e216fea0e78a0a100f674267233bf2a75c2f03b126c351d1",
   "profile_sha256": "58128455725cea2c86c232f02c6c64a4109f633afe2e8e1f52442bdf3acd1e2c"
 }
