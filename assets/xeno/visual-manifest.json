@@ -1,10 +1,10 @@
 {
-  "revision": "103fd360f9b3be68b27116f5a1822a5879252162",
+  "revision": "750db9d42b6f5c87440124cf4f11628e3fc55e96",
   "generator": "matlab/xeno/render_xeno.m",
   "frames": 36,
   "frame_delay_s": 0.16,
   "simulation_duration_s": 72,
-  "gif_bytes": 2.193571E+6,
+  "gif_bytes": 2.193882E+6,
   "live_telemetry": false,
   "data_origin": "synthetic",
   "physical_material": "NOT_FABRICATED"
