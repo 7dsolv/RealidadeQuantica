@@ -1,10 +1,10 @@
 # KONAET / measured benchmark
 
-Source: `971d697e3602f13bd2653a4014fec5bba7e7919d`
+Source: `ecf5108f6be3f14cd139cef2f4df3067e1854172`
 
-Benchmark SHA-256: `c17ea1cc882604e89f92841d940838a1a06ad05f083830db28713f6e74a3c8eb`
+Benchmark SHA-256: `dced6b9f9d4850a6034253a1d2a836b2aad296c21cd49428daa520bcc1090769`
 
-Model bundle SHA-256: `9d8b335dc18095fe69d6f9e8616d501992997d460421838fa241240a0b9fde1b`
+Model bundle SHA-256: `c31931f9190f0016479d4edb5a923f60d46a66859684e0183bcd25476de49d47`
 
 Generated from counts in this package. BA includes abstentions as unresolved cases. Bootstrap intervals are conditional on each series.
 
