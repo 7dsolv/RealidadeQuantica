@@ -15,5 +15,5 @@
   "format": "W1 row-major int8[24,32], b1 int32[24], W2 row-major int8[2,24], b2 int32[2]; little endian",
   "model_credit": "KONAET Sense 842, trained by 7dsolv from random initialization, MIT",
   "source_url": "https://github.com/7dsolv/RealidadeQuantica/tree/main/integrated",
-  "source_revision": "971d697e3602f13bd2653a4014fec5bba7e7919d"
+  "source_revision": "ecf5108f6be3f14cd139cef2f4df3067e1854172"
 }
