@@ -46,7 +46,7 @@ jobs:
       - name: Capturar contexto independente antes dos calculos
         shell: pwsh
         run: ./.dependencies/sovereign/ecosystem/New-KonaetReceiptTrust.ps1 -Laboratory . -Bot .dependencies/bot -Sovereign .dependencies/sovereign -TrustFile "$env:RUNNER_TEMP/konaet-receipt-trust.json"
-      - uses: matlab-actions/setup-matlab@f9e43010f1ae678f7cfa0542fe2a4f60f7d1ad8d
+      - uses: matlab-actions/setup-matlab@561cd5a9cb2e0fad85552fa38f63101ac36c8e17
         with:
           release: R2026b
           cache: true

@@ -55,7 +55,7 @@ jobs:
           cp models/anomalynet/NOTICE.txt artifacts/offline/AnomalyNet-NOTICE.txt
           gfortran -std=f2008 -Wall -Wextra -fcheck=all -O2 \
             fortran/tiny_anomalynet.f90 -o build/tiny_anomalynet
-      - uses: matlab-actions/setup-matlab@f9e43010f1ae678f7cfa0542fe2a4f60f7d1ad8d # v3
+      - uses: matlab-actions/setup-matlab@561cd5a9cb2e0fad85552fa38f63101ac36c8e17 # v3
         with:
           release: R2026b
           cache: true
