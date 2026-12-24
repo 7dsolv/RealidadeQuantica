@@ -2,9 +2,9 @@ Lattice SU(3) 2^4, pure gauge
 Beta: 5.519560, measurements: 80, seed: 17368880
 Wilson mean: 0.626149825265
 Metropolis acceptance: 0.19759115
-Gauge invariance delta: 7.771561e-16
-SU(3) unitarity error: 1.200175e-14
-SU(3) determinant error: 8.886120e-15
+Gauge invariance delta: 6.661338e-16
+SU(3) unitarity error: 1.285519e-14
+SU(3) determinant error: 1.047382e-14
 Wave packet sigma(t): 0.903620834335
 Wave probability integral: 1.000000000000
 Cosmic age H0^-1: 0.950608110262
