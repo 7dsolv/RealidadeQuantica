@@ -4,8 +4,8 @@
     1440,
     900
   ],
-  "gif_bytes": 3.050955E+6,
+  "gif_bytes": 3.07459E+6,
   "animation_data": "computed voltage, current, capacitor charge and hidden activations, not decorative particle motion",
-  "source_revision": "9636fe697d4fd2d81d04cdbb7b1d2ed930419e11",
+  "source_revision": "778c63716c6a99b46602c6c2839eefe1636018cb",
   "physical_live_telemetry": false
 }
