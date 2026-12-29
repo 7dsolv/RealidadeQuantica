@@ -46,13 +46,13 @@
         },
         "Architecture": "amd64",
         "Os": "linux",
-        "Size": 2609999300,
+        "Size": 2609938678,
         "GraphDriver": {
             "Data": {
-                "LowerDir": "/var/lib/docker/overlay2/15805211bce9c37aa592502aebc08747966ef16c0144f202242fd18b8a65d02e/diff:/var/lib/docker/overlay2/0e067942aea37ce3be50ff26dd1d4d5459659fabb48781b484b08835d9344b63/diff:/var/lib/docker/overlay2/912c09875daf8eeb98d2cb00146a07afefb759ccb9442edbd467a0f4e3e560af/diff:/var/lib/docker/overlay2/b9869a5f4e47121a2f63d81ae2a1be0ad7400090404706f412b95cfd1a9ba0b1/diff:/var/lib/docker/overlay2/d353ed6ea3c6e01ef9ff97a244c585bcd537f2d61262f0c261637d880da891fc/diff:/var/lib/docker/overlay2/f169030438ffb5d9bb6f4007ffacbbe90dcc6bd083f11dca4a4bb5bc8c891b11/diff:/var/lib/docker/overlay2/e69d759da032a09ffb860ffc02d29690c1e61167cd14ad2da843f550ca5bc285/diff:/var/lib/docker/overlay2/9723b230f9cd7ab4604a568b7002dfec8385b6ac7f7a894c6109916e0453cdbf/diff:/var/lib/docker/overlay2/fd59c7a8b15e71cd6568445f0cbe8f7098e7364245ee673acf89910830009517/diff:/var/lib/docker/overlay2/62fa880569dded64734c3de3a84cf0d2b53f4869e56e980e3c7533d385645ef4/diff:/var/lib/docker/overlay2/b33f3d23a539b235e570ee8d741884ae8b88c342d25ca5adba146a26a74aa4c8/diff:/var/lib/docker/overlay2/5d36b3d13c9c08490ff99db36b0697c8be90ba5f4810b3e79d0efc870214c458/diff",
-                "MergedDir": "/var/lib/docker/overlay2/6f61e958b048a7789a6f448ec753323d0d5c3a72f5ba208ef374745e12993b01/merged",
-                "UpperDir": "/var/lib/docker/overlay2/6f61e958b048a7789a6f448ec753323d0d5c3a72f5ba208ef374745e12993b01/diff",
-                "WorkDir": "/var/lib/docker/overlay2/6f61e958b048a7789a6f448ec753323d0d5c3a72f5ba208ef374745e12993b01/work"
+                "LowerDir": "/var/lib/docker/overlay2/08d3969f15c54caf099679ec544c1d9cc5584aa092027e2b3ce50c2d44bf146e/diff:/var/lib/docker/overlay2/67ab0234e74a4ab1dd63dffa6bf50390c939b8bea879cefa8da6a3f831244519/diff:/var/lib/docker/overlay2/207c10091997694b4e9374946c4cf0a5f775b3421f69a5eafdf1487f1dc08f74/diff:/var/lib/docker/overlay2/c61ab8d64b4addb391fca2b010e92724e8a0abbf730287f61b469b5ace9cd082/diff:/var/lib/docker/overlay2/b51f1336c3a84aae90b2186879c1e5464fa474f23abe9c0416ae94e563ccd885/diff:/var/lib/docker/overlay2/ad500dd0b6d36bab6978dcf294db66247268d8bca34e77892e49e849ddf73716/diff:/var/lib/docker/overlay2/7506cbc421e9dc7a5cf7aee6c2862b14f76d91d5a795f7b2a7d0170d0c9a5c7c/diff:/var/lib/docker/overlay2/608ba0aebe5168c27353ebb9ad78a2ea30af2a87435dc57b40f1c29dea3bfc25/diff:/var/lib/docker/overlay2/19de089e29a0e91ee8e409ef3d4c3c5b1a1cd178adb5ab710ec720460d3fb730/diff:/var/lib/docker/overlay2/17dfc95074a83fcb74ba985f5a34652af55b8ab24d01fe91347654028879114a/diff:/var/lib/docker/overlay2/8f55577cfc00095c98e78376224830173fe2f8aa4127fe1a033ad64a4b2eab6f/diff:/var/lib/docker/overlay2/68a495ee1c67dbe08b013a7dc3a4794bd720fc994062805ade625d2dd6769918/diff",
+                "MergedDir": "/var/lib/docker/overlay2/da180ae7f702979e451bf8ea1352f4691ae08f599cb11a71dd2ce813ee39f7e5/merged",
+                "UpperDir": "/var/lib/docker/overlay2/da180ae7f702979e451bf8ea1352f4691ae08f599cb11a71dd2ce813ee39f7e5/diff",
+                "WorkDir": "/var/lib/docker/overlay2/da180ae7f702979e451bf8ea1352f4691ae08f599cb11a71dd2ce813ee39f7e5/work"
             },
             "Name": "overlay2"
         },
