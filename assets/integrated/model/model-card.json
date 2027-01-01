@@ -3,8 +3,8 @@
   "author": "7dsolv",
   "initialization": "random He initialization, no imported weights",
   "architecture": "standard dense 32-24-2 ReLU; compatible comparison interface",
-  "revision": "962d9c53ca1b867bbf435a0640b62c5c943ff95f",
-  "training_seed": 8611,
+  "revision": "6337662b249f41474a9387b0f4bac25fe90fcfd1",
+  "training_seed": 9421,
   "training_config": {
     "learning_rate": 0.008,
     "regularization": 0.0001,
@@ -16,22 +16,22 @@
     {
       "name": "fc1_weight.f32",
       "bytes": 3072,
-      "sha256": "c717446cb09107354049b8bd3a5fc1d1acccf7a943aa96bcdd69d45858741ef5"
+      "sha256": "6a1929c51f4b6555ca5dacaacc5816adc4a96946ebb2d2015a800367d9917bb2"
     },
     {
       "name": "fc1_bias.f32",
       "bytes": 96,
-      "sha256": "8e13e33351caaac81df000827097678159182ab5586893a03e457e337a00eb04"
+      "sha256": "1bbfd88aafe8bbc32b46bdef61fadfef1652730fb481c0330a85a668ab43c20f"
     },
     {
       "name": "fc2_weight.f32",
       "bytes": 192,
-      "sha256": "cc29941582eba8142c03b964185b5a3abc594d99adae5439ce4710bba9f7b3ec"
+      "sha256": "72b21bba06f2109ab1decfc5caf1ae5eb82a636eb50766fa6993502abcce5f8c"
     },
     {
       "name": "fc2_bias.f32",
       "bytes": 8,
-      "sha256": "8822ab7304800128b411f462d32ceb0cd496ed7c9c3d13da08906c7491d76a70"
+      "sha256": "dc49ff22c21003550f45b33827b484aea54ceb84c1061e02e2dc145b7bc7249b"
     }
   ],
   "parameters": 842,

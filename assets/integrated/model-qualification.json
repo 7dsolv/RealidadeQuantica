@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_revision": "778c63716c6a99b46602c6c2839eefe1636018cb",
+  "source_revision": "6337662b249f41474a9387b0f4bac25fe90fcfd1",
   "profile": "temperature-anomaly-research-v1",
   "status": "RESEARCH_ONLY",
   "deployment_qualified": false,
@@ -10,18 +10,18 @@
   "cases": [
     {
       "suite": "machine_temperature_system_failure.csv",
-      "balanced_accuracy": 0.56476186369275472,
-      "recall": 0.28873239436619719,
-      "false_positive_rate": 0.1592086669806877,
+      "balanced_accuracy": 0.60374138377130426,
+      "recall": 0.35915492957746481,
+      "false_positive_rate": 0.15167216203485634,
       "coverage": 1,
       "reference_balanced_accuracy": 0.85625078781686825,
       "predictive_thresholds_met": false
     },
     {
       "suite": "ambient_temperature_system_failure.csv",
-      "balanced_accuracy": 0.48869801084990955,
-      "recall": 0.8571428571428571,
-      "false_positive_rate": 0.879746835443038,
+      "balanced_accuracy": 0.4777959382389762,
+      "recall": 0.81318681318681318,
+      "false_positive_rate": 0.85759493670886078,
       "coverage": 1,
       "reference_balanced_accuracy": 0.50953714007511475,
       "predictive_thresholds_met": false
@@ -37,34 +37,34 @@
     },
     {
       "suite": "ec2_request_latency_system_failure.csv",
-      "balanced_accuracy": 0.38653783164100886,
+      "balanced_accuracy": 0.38372093023255816,
       "recall": 0.76744186046511631,
-      "false_positive_rate": 0.9943661971830986,
+      "false_positive_rate": 1,
       "coverage": 0.97487437185929648,
       "reference_balanced_accuracy": 0.38372093023255816,
       "predictive_thresholds_met": false
     },
     {
       "suite": "nyc_taxi.csv",
-      "balanced_accuracy": 0.49391472868217051,
-      "recall": 0.98449612403100772,
-      "false_positive_rate": 0.9966666666666667,
+      "balanced_accuracy": 0.49612403100775193,
+      "recall": 0.99224806201550386,
+      "false_positive_rate": 1,
       "coverage": 1,
       "reference_balanced_accuracy": 0.5,
       "predictive_thresholds_met": false
     },
     {
       "suite": "ec2_cpu_utilization_5f5533.csv",
-      "balanced_accuracy": 0.5128571428571429,
-      "recall": 0.86,
-      "false_positive_rate": 0.8342857142857143,
+      "balanced_accuracy": 0.48142857142857143,
+      "recall": 0.92,
+      "false_positive_rate": 0.95714285714285718,
       "coverage": 0.99,
       "reference_balanced_accuracy": 0.46142857142857147,
       "predictive_thresholds_met": false
     }
   ],
   "reason": "Observed public series and simulated RTL do not qualify a physical product. New device holdout and bench evidence require separate review.",
-  "benchmark_sha256": "385e7c70911e1265b2d54f8879105064bb78aba09087d7206b6ff2410b0cbd25",
-  "model_bundle_sha256": "2a92464e438e520fc72d552f8b6238613f228c21a78801e54901cd2e069fa157",
+  "benchmark_sha256": "ed15fb6c2a1752ef5f9fdb8caae6861968f97dbb1b2daa08efc531c802704715",
+  "model_bundle_sha256": "1bac029b8559c74524a753dce4dcbf91a136f0b761ffdb782924b0b596a0c9a0",
   "profile_sha256": "58128455725cea2c86c232f02c6c64a4109f633afe2e8e1f52442bdf3acd1e2c"
 }
