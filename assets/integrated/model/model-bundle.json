@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "training_seed": 8611,
+  "training_seed": 9421,
   "research_contract": "b120cff3dfc64b01198035dfd966db0ada72331a863f41f30ba9a44ad7655292",
   "files": [
     {
       "name": "fc1_weight.f32",
-      "sha256": "c717446cb09107354049b8bd3a5fc1d1acccf7a943aa96bcdd69d45858741ef5"
+      "sha256": "6a1929c51f4b6555ca5dacaacc5816adc4a96946ebb2d2015a800367d9917bb2"
     },
     {
       "name": "fc1_bias.f32",
-      "sha256": "8e13e33351caaac81df000827097678159182ab5586893a03e457e337a00eb04"
+      "sha256": "1bbfd88aafe8bbc32b46bdef61fadfef1652730fb481c0330a85a668ab43c20f"
     },
     {
       "name": "fc2_weight.f32",
-      "sha256": "cc29941582eba8142c03b964185b5a3abc594d99adae5439ce4710bba9f7b3ec"
+      "sha256": "72b21bba06f2109ab1decfc5caf1ae5eb82a636eb50766fa6993502abcce5f8c"
     },
     {
       "name": "fc2_bias.f32",
-      "sha256": "8822ab7304800128b411f462d32ceb0cd496ed7c9c3d13da08906c7491d76a70"
+      "sha256": "dc49ff22c21003550f45b33827b484aea54ceb84c1061e02e2dc145b7bc7249b"
     },
     {
       "name": "model-card.json",
-      "sha256": "058dc50d1cdc7de5a0364d388f57baa047b3fb4bdcb39c82d583bd99070685f5"
+      "sha256": "02fcd4e655a2d53bb9b09e3293a18e5ac480e2d83b70a7c308a9cba471cdaff6"
     },
     {
       "name": "quantization.json",
-      "sha256": "1ac985bc4b20edfe283f2b63687ebc77f5f0bba1867409fb6fc7783660979db3"
+      "sha256": "ccf337930642154f59205ea3b33b346398b848d50e369daab18e8ea513a764a4"
     },
     {
       "name": "konaet-int8.bin",
-      "sha256": "10008e59595a543111a060a6d440a4b77b292552867226c6f09a6347b8b7a23e"
+      "sha256": "ff83e59a4dbc7fd00e9be8f919be35e9f6a99c7c8aa83623aa3b127797ecebc1"
     }
   ]
 }
